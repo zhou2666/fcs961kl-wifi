@@ -1,4 +1,4 @@
-# FCS961K-L SDIO Wi-Fi 扩展板（AX7Z100 / J33）
+# 移远通信FCS961K-L SDIO Wi-Fi 扩展板（AX7Z100 / J33）
 
 基于移远 FCS961K-L 模块的 SDIO Wi-Fi 扩展板设计，配套 AIC8800 Linux 驱动源码与移植记录。
 
