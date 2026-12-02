@@ -1,0 +1,19 @@
+# 本地参考附件不得随公开仓库上传
+local_reference_DO_NOT_UPLOAD/
+*.eprj2-wal
+*.eprj2-shm
+*_backup/
+__pycache__/
+*.pyc
+*.o
+*.ko
+*.cmd
+*.symvers
+*.order
+.tmp_versions/
+BOOT.BIN
+image.ub
+rootfs.*
+
+# Embedded firmware blob is retained only in local reference materials
+software/drivers/aic8800/aic8800_bsp/aicwf_firmware_array.c

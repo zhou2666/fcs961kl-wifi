@@ -1,0 +1,14 @@
+{
+  "driver_files": 144,
+  "source_archive_sha256": "5463052585d02ec1d618fca34724ffffcdb8496159ab3c738446af002c33d556",
+  "extraction": "driver/aic8800 files, byte-for-byte; original copyright headers retained",
+  "license_markers": {
+    "module_gpl_declaration": 4,
+    "gpl_v2_text_marker": 5
+  },
+  "not_rebuilt_during_packaging": true,
+  "public_package_exclusions": [
+    "aic8800/aic8800_bsp/aicwf_firmware_array.c (embedded firmware; redistribution terms unconfirmed)"
+  ],
+  "public_driver_files": 143
+}

@@ -1,0 +1,43 @@
+--- a/Makefile
++++ b/Makefile
+@@ -1,5 +1,5 @@
+-ccflags-y += ‑Wmissing‑prototypes
+-CONFIG_AIC8800_BTLPM_SUPPORT := m
++ccflags-y += -Wmissing-prototypes
++CONFIG_AIC8800_BTLPM_SUPPORT := n
+ CONFIG_AIC8800_WLAN_SUPPORT := m
+ CONFIG_AIC_WLAN_SUPPORT := m
+ 
+--- a/Kconfig
++++ b/Kconfig
+@@ -1,6 +1,7 @@
+ config AIC_WLAN_SUPPORT
+ 	bool "AIC wireless Support"
+-	default m
++	depends on WLAN && MMC && CFG80211
++	default n
+ 	help
+ 	  This is support for aic wireless chip.
+ 
+--- a/aic8800_bsp/Makefile
++++ b/aic8800_bsp/Makefile
+@@ -95,7 +95,7 @@
+ CONFIG_PLATFORM_ALLWINNER ?=n
+ CONFIG_PLATFORM_INGENIC_T20 ?= n
+ CONFIG_PLATFORM_AMLOGIC ?= n
+-CONFIG_PLATFORM_UBUNTU ?= y
++CONFIG_PLATFORM_UBUNTU ?= n
+ 
+ ifeq ($(CONFIG_PLATFORM_ROCKCHIP), y)
+ ccflags-$(CONFIG_PLATFORM_ROCKCHIP) += -DCONFIG_PLATFORM_ROCKCHIP
+--- a/aic8800_fdrv/Makefile
++++ b/aic8800_fdrv/Makefile
+@@ -367,7 +367,7 @@
+ CONFIG_PLATFORM_ALLWINNER ?= n
+ CONFIG_PLATFORM_INGENIC_T20 ?= n
+ CONFIG_PLATFORM_AMLOGIC ?= n
+-CONFIG_PLATFORM_UBUNTU ?= y
++CONFIG_PLATFORM_UBUNTU ?= n
+ 
+ ifeq ($(CONFIG_PLATFORM_ROCKCHIP), y)
+ ARCH := arm64
