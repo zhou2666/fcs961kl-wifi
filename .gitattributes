@@ -1,0 +1,2 @@
+# Preserve source and hardware file bytes, including original line endings
+* -text
